@@ -1,0 +1,55 @@
+/* Shared button styles */
+.primaryButton {
+  background: #3b82f6;
+  color: white;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.primaryButton:hover {
+  background: #2563eb;
+}
+
+.secondaryButton {
+  background: transparent;
+  color: #e5eefc;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+}
+
+.secondaryButton:hover {
+  background: rgba(148, 163, 184, 0.1);
+}
+
+.goodButton {
+  background: #16a34a;
+  color: white;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.goodButton:hover {
+  background: #15803d;
+}
+
+.badButton {
+  background: #dc2626;
+  color: white;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.badButton:hover {
+  background: #b91c1c;
+}

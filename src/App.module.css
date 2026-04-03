@@ -1,0 +1,12 @@
+/* App layout */
+.page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0b1020 0%, #111827 100%);
+  color: #e5eefc;
+  padding: 32px 20px;
+}
+
+.shell {
+  max-width: 1180px;
+  margin: 0 auto;
+}

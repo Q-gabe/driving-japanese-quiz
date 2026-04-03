@@ -1,0 +1,105 @@
+.section {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 24px;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.title {
+  margin: 0;
+  font-size: 24px;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  color: #94a3b8;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.th {
+  text-align: left;
+  font-size: 13px;
+  color: #93c5fd;
+  padding: 12px 10px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+  white-space: nowrap;
+}
+
+.td {
+  padding: 12px 10px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  vertical-align: top;
+}
+
+.tdJapanese {
+  padding: 12px 10px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  vertical-align: top;
+  max-width: 120px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.progressCorrect {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #4ade80;
+  font-weight: 600;
+}
+
+.progressCorrect::before {
+  content: '✓';
+  font-size: 12px;
+}
+
+.progressDivider {
+  color: #64748b;
+  margin: 0 6px;
+}
+
+.progressWrong {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #f87171;
+  font-weight: 600;
+}
+
+.progressWrong::before {
+  content: '✗';
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .table {
+    font-size: 14px;
+  }
+  
+  .th,
+  .td {
+    padding: 8px 6px;
+  }
+  
+  .tdJapanese {
+    max-width: 80px;
+    padding: 8px 6px;
+  }
+}

@@ -1,0 +1,31 @@
+.container {
+  background: rgba(30, 58, 95, 0.5);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 20px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 18px;
+  padding: 16px;
+}
+
+.value {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.label {
+  color: #94a3b8;
+  margin-top: 4px;
+  font-size: 14px;
+}
